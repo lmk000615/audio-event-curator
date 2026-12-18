@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>声谱复核台 · 声音事件清洗</title><link rel="stylesheet" href="desk.css"><link rel="stylesheet" href="guide.css">
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="heat" color-interpolation-filters="sRGB"><feComponentTransfer>
+<feFuncR type="table" tableValues=".025 .025 .03 .04 .035 .04 .08 .19 .60 .98 1"/>
+<feFuncG type="table" tableValues=".065 .07 .085 .115 .17 .29 .5 .77 .92 .88 .57"/>
+<feFuncB type="table" tableValues=".12 .13 .16 .21 .27 .38 .5 .61 .68 .51 .27"/>
+</feComponentTransfer></filter></defs></svg>
+<header><div class="frame top"><div class="brand"><svg width="31" height="32" viewBox="0 0 31 32" aria-hidden="true"><path stroke="#00796b" stroke-width="3.1" stroke-linecap="round" d="M2 14v5m5-11v16M12 3v25m5-18v13m5-17v19m5-13v8"/></svg>声谱复核台 <small><span id="classCount"></span></small></div>
+<nav><a href="#bubbles">亚型气泡图</a><a href="#history">裁定记录</a><a href="#method">工程方法</a></nav>
+<div class="flex"><button id="undo" onclick="undoLast()">撤销上次</button><button class="main" id="export" onclick="exportDialog()">导出与备份</button></div></div></header>
+<main id="app" class="frame"><p>正在读取本地分组索引…</p></main>
+<footer class="frame">本地复核 · 试听原始录音，请先调低音量。裁定只保存在此浏览器，建议导出备份。原始 WAV、TXT 和分包保持不变。</footer>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div><div id="hint" hidden></div>
+<input hidden id="import" type="file" accept=".json">
+<script src="data/catalog.js"></script><script src="audio.js"></script><script src="actions.js"></script><script src="guide.js"></script><script src="desk.js"></script>
+</body></html>

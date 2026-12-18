@@ -1,0 +1,60 @@
+.guide{margin:21px auto 0;max-width:1190px}
+.guide .panel{padding:24px 27px;margin-bottom:16px}
+.guidehead{background:linear-gradient(115deg,#fff 40%,#e6f3f0)}
+.kicker{font-size:12px;letter-spacing:1px;color:var(--green);font-weight:bold}
+.guidehead h1{font-size:29px;margin-top:4px}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:19px}
+.flow button{display:flex;flex-direction:column;align-items:flex-start;gap:5px;position:relative;padding:13px 14px;text-align:left;border-radius:11px;white-space:normal}
+.flow b{color:var(--green);font:700 20px Consolas,monospace}
+.flow strong{font-size:15px}
+.flow button:not(:last-child):after{position:absolute;content:"→";font-size:16px;color:#739798;right:-17px;top:42%}
+.steptitle{margin-bottom:12px}
+.steptitle h2{flex:1}
+.stepid{font:700 16px Consolas,monospace;color:white;background:#133842;padding:7px 9px;border-radius:8px}
+.guidegrid{display:grid;grid-template-columns:1fr 1.15fr;gap:25px;align-items:center}
+.guidegrid>*{min-width:0}
+.big{font-size:32px;font-weight:700}
+.stacked,.track,.components{display:flex;border-radius:8px;overflow:hidden;margin:10px 0}
+.stacked{height:15px}
+.guide .clip .graph{height:185px}
+.callout,.goldline{background:#eff7f5;border-left:3px solid #129781;margin-top:15px;border-radius:3px 9px 9px 3px;padding:14px 17px;line-height:1.85}
+.casepicker{margin:14px 0}
+.casepicker button[aria-pressed=true]{background:#163b43;color:white}
+.track{height:20px;background:#d7e6e7;position:relative}
+.track span{background:#109d81;position:absolute;height:100%;border-radius:5px}
+.components{color:white;line-height:1.4;margin:17px 0}
+.components small{color:#e0eef2;display:block}
+.components>div{padding:13px 16px;width:65%;background:#087b70}
+.components>div+div{width:35%;background:#305576}
+.bar{display:grid;grid-template-columns:93px 1fr 45px 95px;align-items:center;gap:9px;padding:6px 0;font-size:13px}
+.bar div{background:#e2edec;height:8px;border-radius:4px}
+.bar i{display:block;height:100%;background:#0c9887;border-radius:4px}
+.miniFlow{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:16px 0}
+.miniFlow span{flex:1;text-align:center;background:#eef5f4;padding:12px 4px;border-radius:9px;font-size:13px;line-height:1.8}
+.miniFlow i{font-size:20px;color:var(--green);font-style:normal}
+.guide details{margin-top:13px;background:#f6f9f9;border-radius:9px;padding:12px 15px}
+.guide details summary{color:var(--green);font-weight:600}
+.rules,.totals,.cuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
+.rules>div,.totals>div,.cuts>div{border:1px solid var(--edge);border-radius:10px;background:white;padding:14px}
+.rules p{font-size:13px;margin-bottom:0}
+.totals strong{display:block;font-size:25px;margin-top:4px}
+.cuts>div{font-size:13px;padding:8px}
+.cuts b{float:right;color:var(--green)}
+.cta{color:white;background:var(--green);padding:7px 11px;border-radius:8px}
+@media(max-width:990px){
+ .flow{grid-template-columns:repeat(3,minmax(0,1fr))}.flow button:nth-child(3):after{display:none}
+ .guidegrid{grid-template-columns:minmax(0,1fr);gap:14px}
+ .rules,.totals,.cuts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .guide .panel{padding:18px}
+}
+@media(max-width:660px){
+ .guide .panel{padding:13px}.guidehead h1{font-size:22px}.guide h2{font-size:17px}
+ .flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.flow button{gap:0;padding:9px}.flow button:after{display:none}
+ .flow strong{font-size:13px}.flow b{font-size:15px}.flow small{font-size:11px}
+ .steptitle button,.steptitle .fill{display:none}.guide .clip .graph{height:135px}
+ .casepicker{gap:5px}.casepicker button{padding:5px 7px;font-size:12px}
+ .miniFlow{flex-direction:column;gap:5px}.miniFlow span{width:100%}.miniFlow i{transform:rotate(90deg);line-height:1}
+ .components>div{font-size:12px;padding:10px 8px}.components small{font-size:11px}
+ .bar{grid-template-columns:73px 1fr 33px 74px;gap:4px;font-size:12px}
+ .rules,.cuts{grid-template-columns:minmax(0,1fr)}.totals>div{padding:10px}
+}
